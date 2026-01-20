@@ -1,0 +1,8 @@
+setting jaringan di cisco
+1.pertama buka aplikasi cisco
+2.lalu masukkan router1 switch 1 dan 2 komputer
+3.lalu gabungkan perangkat menggunakan kabel straight
+4.lalu masukkan ip di router contoh 192.168.10.1
+5.setelah itu masukkan ip di komputer
+6.setelah memasukkan ip lanjut untuk tes apakah konfigurasi berhasil
+7.kalo sudah berhasil yaudah
